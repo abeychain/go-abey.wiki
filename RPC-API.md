@@ -258,32 +258,37 @@
         - [Parameters](#parameters-54)
         - [Returns](#returns-54)
         - [Example](#example-54)
-  - [Impawn](#impawn)
-      - [impawn_getAllStakingAccount](#impawn_getallstakingaccount)
+      - [abey_balance](#abey_balance)
         - [Parameters](#parameters-55)
         - [Example Parameters](#example-parameters-27)
         - [Returns](#returns-55)
         - [Example](#example-55)
-      - [impawn_getStakingAsset](#impawn_getstakingasset)
+  - [Impawn](#impawn)
+      - [impawn_getAllStakingAccount](#impawn_getallstakingaccount)
         - [Parameters](#parameters-56)
         - [Example Parameters](#example-parameters-28)
         - [Returns](#returns-56)
         - [Example](#example-56)
-      - [impawn_getLockedAsset](#impawn_getlockedasset)
+      - [impawn_getStakingAsset](#impawn_getstakingasset)
         - [Parameters](#parameters-57)
         - [Example Parameters](#example-parameters-29)
         - [Returns](#returns-57)
         - [Example](#example-57)
-      - [impawn_getAllCancelableAsset](#impawn_getallcancelableasset)
+      - [impawn_getLockedAsset](#impawn_getlockedasset)
         - [Parameters](#parameters-58)
         - [Example Parameters](#example-parameters-30)
         - [Returns](#returns-58)
         - [Example](#example-58)
-      - [impawn_getStakingAccount](#impawn_getstakingaccount)
+      - [impawn_getAllCancelableAsset](#impawn_getallcancelableasset)
         - [Parameters](#parameters-59)
         - [Example Parameters](#example-parameters-31)
         - [Returns](#returns-59)
         - [Example](#example-59)
+      - [impawn_getStakingAccount](#impawn_getstakingaccount)
+        - [Parameters](#parameters-60)
+        - [Example Parameters](#example-parameters-32)
+        - [Returns](#returns-60)
+        - [Example](#example-60)
  
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -330,6 +335,7 @@ JSON-RPC 2.0/ Batch requests/  HTTP/  IPC/  WS
 The following methods have an extra default block parameter:
 
 - [abey_getBalance](#abey_getbalance)
+- [abey_balance](#abey_balance)
 - [abey_getCode](#abey_getcode)
 - [abey_getTransactionCount](#abey_gettransactioncount)
 - [abey_getStorageAt](#abey_getstorageat)
@@ -344,7 +350,7 @@ When requests are made that act on the state of abeychain, the last default bloc
 
 The following options are possible for the defaultBlock parameter:
 
-- `HEX String` - an integer block number
+- `HEX String` - an integer block number【
 - `String "earliest"` for the earliest/genesis block
 - `String "latest"` - for the latest mined block
 - `String "pending"` - for the pending state/transactions
@@ -368,6 +374,7 @@ The examples also do not include the URL/IP & port combination which must be the
 |[accounts](#abey_accounts)|
 |[blockNumber](#abey_blockNumber) |
 |[getBalance](#abey_getBalance)|
+|[balance](#abey_balance)|
 |[getStorageAt](#abey_getStorageAt) |
 | [getTransactionCount](#abey_getTransactionCount)|
 | [getBlockTransactionCountByHash](#abey_getBlockTransactionCountByHash) |
@@ -2896,6 +2903,43 @@ curl -X POST --data '{"jsonrpc":"2.0", "method":"abey_getChainRewardContent", "p
                 }],
                 time: "0x5e6036ac"
               }
+}
+```
+
+***
+
+#### abey_balance
+
+Returns the balance of the account of given address.
+
+##### Parameters
+
+1. `DATA`, address formatted by abey - address to check for balance.
+2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`, see the [default block parameter](#the-default-block-parameter)
+
+##### Example Parameters
+```js
+params: [
+   'ABEYWkjDk3QyxZqshGPk6KtasYDc97N6yZTk2',
+   'latest'
+]
+```
+
+##### Returns
+
+`QUANTITY` - integer of the current balance in wei.
+
+
+##### Example
+```js
+// Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"abey_getBalance","params":["ABEYWkjDk3QyxZqshGPk6KtasYDc97N6yZTk2", "latest"],"id":1}'
+
+// Result
+{
+  "id":1,
+  "jsonrpc": "2.0",
+  "result": "0x0234c8a3397aab58" // 158972490234375000
 }
 ```
 
