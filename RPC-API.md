@@ -68,227 +68,243 @@
         - [Example Parameters](#example-parameters-1)
         - [Returns](#returns-13)
         - [Example](#example-13)
-      - [abey_getStorageAt](#abey_getstorageat)
+      - [abey_getLockBalance](#abey_getlockbalance)
         - [Parameters](#parameters-14)
+        - [Example Parameters](#example-parameters-2)
         - [Returns](#returns-14)
         - [Example](#example-14)
-      - [abey_getTransactionCount](#abey_gettransactioncount)
+      - [abey_getTotalBalance](#abey_gettotalbalance)
         - [Parameters](#parameters-15)
-        - [Example Parameters](#example-parameters-2)
+        - [Example Parameters](#example-parameters-3)
         - [Returns](#returns-15)
         - [Example](#example-15)
-      - [abey_getBlockTransactionCountByHash](#abey_getblocktransactioncountbyhash)
+      - [abey_getStorageAt](#abey_getstorageat)
         - [Parameters](#parameters-16)
-        - [Example Parameters](#example-parameters-3)
         - [Returns](#returns-16)
         - [Example](#example-16)
-      - [abey_getBlockTransactionCountByNumber](#abey_getblocktransactioncountbynumber)
+      - [abey_getTransactionCount](#abey_gettransactioncount)
         - [Parameters](#parameters-17)
         - [Example Parameters](#example-parameters-4)
         - [Returns](#returns-17)
         - [Example](#example-17)
-      - [abey_getCode](#abey_getcode)
+      - [abey_getBlockTransactionCountByHash](#abey_getblocktransactioncountbyhash)
         - [Parameters](#parameters-18)
         - [Example Parameters](#example-parameters-5)
         - [Returns](#returns-18)
         - [Example](#example-18)
-      - [abey_sign](#abey_sign)
+      - [abey_getBlockTransactionCountByNumber](#abey_getblocktransactioncountbynumber)
         - [Parameters](#parameters-19)
+        - [Example Parameters](#example-parameters-6)
         - [Returns](#returns-19)
         - [Example](#example-19)
-      - [abey_sendTransaction](#abey_sendtransaction)
+      - [abey_getCode](#abey_getcode)
         - [Parameters](#parameters-20)
-        - [Example Parameters](#example-parameters-6)
+        - [Example Parameters](#example-parameters-7)
         - [Returns](#returns-20)
         - [Example](#example-20)
-      - [abey_sendRawTransaction](#abey_sendrawtransaction)
+      - [abey_sign](#abey_sign)
         - [Parameters](#parameters-21)
-        - [Example Parameters](#example-parameters-7)
         - [Returns](#returns-21)
         - [Example](#example-21)
-      - [abey_sendTrueRawTransaction](#abey_sendtruerawtransaction)
+      - [abey_sendTransaction](#abey_sendtransaction)
         - [Parameters](#parameters-22)
         - [Example Parameters](#example-parameters-8)
         - [Returns](#returns-22)
         - [Example](#example-22)
-      - [abey_call](#abey_call)
+      - [abey_sendRawTransaction](#abey_sendrawtransaction)
         - [Parameters](#parameters-23)
+        - [Example Parameters](#example-parameters-9)
         - [Returns](#returns-23)
         - [Example](#example-23)
-      - [abey_estimateGas](#abey_estimategas)
+      - [abey_sendAbeyRawTransaction](#abey_sendabeyrawtransaction)
         - [Parameters](#parameters-24)
+        - [Example Parameters](#example-parameters-10)
         - [Returns](#returns-24)
         - [Example](#example-24)
-      - [abey_getBlockByHash](#abey_getblockbyhash)
+      - [abey_call](#abey_call)
         - [Parameters](#parameters-25)
-        - [Example Parameters](#example-parameters-9)
         - [Returns](#returns-25)
         - [Example](#example-25)
-      - [abey_getBlockByNumber](#abey_getblockbynumber)
+      - [abey_estimateGas](#abey_estimategas)
         - [Parameters](#parameters-26)
-        - [Example Parameters](#example-parameters-10)
         - [Returns](#returns-26)
         - [Example](#example-26)
-      - [abey_getTransactionByHash](#abey_gettransactionbyhash)
+      - [abey_getBlockByHash](#abey_getblockbyhash)
         - [Parameters](#parameters-27)
         - [Example Parameters](#example-parameters-11)
         - [Returns](#returns-27)
         - [Example](#example-27)
-      - [abey_getTransactionByBlockHashAndIndex](#abey_gettransactionbyblockhashandindex)
+      - [abey_getBlockByNumber](#abey_getblockbynumber)
         - [Parameters](#parameters-28)
         - [Example Parameters](#example-parameters-12)
         - [Returns](#returns-28)
         - [Example](#example-28)
-      - [abey_getTransactionByBlockNumberAndIndex](#abey_gettransactionbyblocknumberandindex)
+      - [abey_getTransactionByHash](#abey_gettransactionbyhash)
         - [Parameters](#parameters-29)
         - [Example Parameters](#example-parameters-13)
         - [Returns](#returns-29)
         - [Example](#example-29)
-      - [abey_getTransactionReceipt](#abey_gettransactionreceipt)
+      - [abey_getTransactionByBlockHashAndIndex](#abey_gettransactionbyblockhashandindex)
         - [Parameters](#parameters-30)
         - [Example Parameters](#example-parameters-14)
         - [Returns](#returns-30)
         - [Example](#example-30)
-      - [abey_newFilter](#abey_newfilter)
-        - [A note on specifying topic filters:](#a-note-on-specifying-topic-filters)
+      - [abey_getTransactionByBlockNumberAndIndex](#abey_gettransactionbyblocknumberandindex)
         - [Parameters](#parameters-31)
         - [Example Parameters](#example-parameters-15)
         - [Returns](#returns-31)
         - [Example](#example-31)
-      - [abey_newBlockFilter](#abey_newblockfilter)
+      - [abey_getTransactionReceipt](#abey_gettransactionreceipt)
         - [Parameters](#parameters-32)
+        - [Example Parameters](#example-parameters-16)
         - [Returns](#returns-32)
         - [Example](#example-32)
-      - [abey_newPendingTransactionFilter](#abey_newpendingtransactionfilter)
+      - [abey_newFilter](#abey_newfilter)
+        - [A note on specifying topic filters:](#a-note-on-specifying-topic-filters)
         - [Parameters](#parameters-33)
+        - [Example Parameters](#example-parameters-17)
         - [Returns](#returns-33)
         - [Example](#example-33)
-      - [abey_uninstallFilter](#abey_uninstallfilter)
+      - [abey_newBlockFilter](#abey_newblockfilter)
         - [Parameters](#parameters-34)
-        - [Example Parameters](#example-parameters-16)
         - [Returns](#returns-34)
         - [Example](#example-34)
-      - [abey_getFilterChanges](#abey_getfilterchanges)
+      - [abey_newPendingTransactionFilter](#abey_newpendingtransactionfilter)
         - [Parameters](#parameters-35)
-        - [Example Parameters](#example-parameters-17)
         - [Returns](#returns-35)
         - [Example](#example-35)
-      - [abey_getFilterLogs](#abey_getfilterlogs)
+      - [abey_uninstallFilter](#abey_uninstallfilter)
         - [Parameters](#parameters-36)
         - [Example Parameters](#example-parameters-18)
         - [Returns](#returns-36)
         - [Example](#example-36)
-      - [abey_getLogs](#abey_getlogs)
+      - [abey_getFilterChanges](#abey_getfilterchanges)
         - [Parameters](#parameters-37)
         - [Example Parameters](#example-parameters-19)
         - [Returns](#returns-37)
         - [Example](#example-37)
-      - [abey_getWork](#abey_getwork)
+      - [abey_getFilterLogs](#abey_getfilterlogs)
         - [Parameters](#parameters-38)
+        - [Example Parameters](#example-parameters-20)
         - [Returns](#returns-38)
         - [Example](#example-38)
-      - [abey_submitWork](#abey_submitwork)
+      - [abey_getLogs](#abey_getlogs)
         - [Parameters](#parameters-39)
-        - [Example Parameters](#example-parameters-20)
+        - [Example Parameters](#example-parameters-21)
         - [Returns](#returns-39)
         - [Example](#example-39)
-      - [abey_submitHashrate](#abey_submithashrate)
+      - [abey_getWork](#abey_getwork)
         - [Parameters](#parameters-40)
-        - [Example Parameters](#example-parameters-21)
         - [Returns](#returns-40)
         - [Example](#example-40)
-      - [abey_committeeNumber](#abey_committeenumber)
+      - [abey_submitWork](#abey_submitwork)
         - [Parameters](#parameters-41)
+        - [Example Parameters](#example-parameters-22)
         - [Returns](#returns-41)
         - [Example](#example-41)
-      - [abey_fruitNumber](#abey_fruitnumber)
+      - [abey_submitHashrate](#abey_submithashrate)
         - [Parameters](#parameters-42)
+        - [Example Parameters](#example-parameters-23)
         - [Returns](#returns-42)
         - [Example](#example-42)
-      - [abey_rewardSnailBlock](#abey_rewardsnailblock)
+      - [abey_committeeNumber](#abey_committeenumber)
         - [Parameters](#parameters-43)
         - [Returns](#returns-43)
         - [Example](#example-43)
-      - [abey_snailBlockNumber](#abey_snailblocknumber)
+      - [abey_fruitNumber](#abey_fruitnumber)
         - [Parameters](#parameters-44)
         - [Returns](#returns-44)
         - [Example](#example-44)
-      - [abey_getCommittee](#abey_getcommittee)
+      - [abey_rewardSnailBlock](#abey_rewardsnailblock)
         - [Parameters](#parameters-45)
         - [Returns](#returns-45)
         - [Example](#example-45)
-      - [abey_getFruitByNumber](#abey_getfruitbynumber)
+      - [abey_snailBlockNumber](#abey_snailblocknumber)
         - [Parameters](#parameters-46)
-        - [Example Parameters](#example-parameters-22)
         - [Returns](#returns-46)
         - [Example](#example-46)
-      - [abey_getFruitByHash](#abey_getfruitbyhash)
+      - [abey_getCommittee](#abey_getcommittee)
         - [Parameters](#parameters-47)
-        - [Example Parameters](#example-parameters-23)
         - [Returns](#returns-47)
         - [Example](#example-47)
-      - [abey_getRewardBlock](#abey_getrewardblock)
+      - [abey_getFruitByNumber](#abey_getfruitbynumber)
         - [Parameters](#parameters-48)
         - [Example Parameters](#example-parameters-24)
         - [Returns](#returns-48)
         - [Example](#example-48)
-      - [abey_getSnailBlockByNumber](#abey_getsnailblockbynumber)
+      - [abey_getFruitByHash](#abey_getfruitbyhash)
         - [Parameters](#parameters-49)
         - [Example Parameters](#example-parameters-25)
         - [Returns](#returns-49)
         - [Example](#example-49)
-      - [abey_getSnailBlockByHash](#abey_getsnailblockbyhash)
+      - [abey_getBlockFruitCountByNumber](#abey_getblockfruitcountbynumber)
         - [Parameters](#parameters-50)
         - [Example Parameters](#example-parameters-26)
         - [Returns](#returns-50)
         - [Example](#example-50)
-      - [abey_getDataset](#abey_getdataset)
+      - [abey_getBlockFruitCountByHash](#abey_getblockfruitcountbyhash)
         - [Parameters](#parameters-51)
+        - [Example Parameters](#example-parameters-27)
         - [Returns](#returns-51)
         - [Example](#example-51)
-      - [abey_getSnailRewardContent](#abey_getsnailrewardcontent)
+      - [abey_getRewardBlock](#abey_getrewardblock)
         - [Parameters](#parameters-52)
+        - [Example Parameters](#example-parameters-28)
         - [Returns](#returns-52)
         - [Example](#example-52)
-      - [abey_getRecentChainRewardContent](#abey_getrecentchainrewardcontent)
+      - [abey_getSnailBlockByNumber](#abey_getsnailblockbynumber)
         - [Parameters](#parameters-53)
+        - [Example Parameters](#example-parameters-29)
         - [Returns](#returns-53)
         - [Example](#example-53)
-      - [abey_getChainRewardContent](#abey_getchainrewardcontent)
+      - [abey_getSnailBlockByHash](#abey_getsnailblockbyhash)
         - [Parameters](#parameters-54)
+        - [Example Parameters](#example-parameters-30)
         - [Returns](#returns-54)
         - [Example](#example-54)
-      - [abey_balance](#abey_balance)
+      - [abey_getDataset](#abey_getdataset)
         - [Parameters](#parameters-55)
-        - [Example Parameters](#example-parameters-27)
         - [Returns](#returns-55)
         - [Example](#example-55)
-  - [Impawn](#impawn)
-      - [impawn_getAllStakingAccount](#impawn_getallstakingaccount)
+      - [abey_getSnailRewardContent](#abey_getsnailrewardcontent)
         - [Parameters](#parameters-56)
-        - [Example Parameters](#example-parameters-28)
         - [Returns](#returns-56)
         - [Example](#example-56)
-      - [impawn_getStakingAsset](#impawn_getstakingasset)
+      - [abey_getChainRewardContent](#abey_getchainrewardcontent)
         - [Parameters](#parameters-57)
-        - [Example Parameters](#example-parameters-29)
         - [Returns](#returns-57)
         - [Example](#example-57)
-      - [impawn_getLockedAsset](#impawn_getlockedasset)
+      - [abey_balance](#abey_balance)
         - [Parameters](#parameters-58)
-        - [Example Parameters](#example-parameters-30)
+        - [Example Parameters](#example-parameters-31)
         - [Returns](#returns-58)
         - [Example](#example-58)
-      - [impawn_getAllCancelableAsset](#impawn_getallcancelableasset)
+  - [Impawn](#impawn)
+      - [impawn_getAllStakingAccount](#impawn_getallstakingaccount)
         - [Parameters](#parameters-59)
-        - [Example Parameters](#example-parameters-31)
+        - [Example Parameters](#example-parameters-32)
         - [Returns](#returns-59)
         - [Example](#example-59)
-      - [impawn_getStakingAccount](#impawn_getstakingaccount)
+      - [impawn_getStakingAsset](#impawn_getstakingasset)
         - [Parameters](#parameters-60)
-        - [Example Parameters](#example-parameters-32)
+        - [Example Parameters](#example-parameters-33)
         - [Returns](#returns-60)
         - [Example](#example-60)
+      - [impawn_getLockedAsset](#impawn_getlockedasset)
+        - [Parameters](#parameters-61)
+        - [Example Parameters](#example-parameters-34)
+        - [Returns](#returns-61)
+        - [Example](#example-61)
+      - [impawn_getAllCancelableAsset](#impawn_getallcancelableasset)
+        - [Parameters](#parameters-62)
+        - [Example Parameters](#example-parameters-35)
+        - [Returns](#returns-62)
+        - [Example](#example-62)
+      - [impawn_getStakingAccount](#impawn_getstakingaccount)
+        - [Parameters](#parameters-63)
+        - [Example Parameters](#example-parameters-36)
+        - [Returns](#returns-63)
+        - [Example](#example-63)
  
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -374,6 +390,8 @@ The examples also do not include the URL/IP & port combination which must be the
 |[accounts](#abey_accounts)|
 |[blockNumber](#abey_blockNumber) |
 |[getBalance](#abey_getBalance)|
+|[getLockBalance](#abey_getLockBalance)|
+|[getTotalBalance](#abey_getTotalBalance)|
 |[balance](#abey_balance)|
 |[getStorageAt](#abey_getStorageAt) |
 | [getTransactionCount](#abey_getTransactionCount)|
@@ -383,7 +401,7 @@ The examples also do not include the URL/IP & port combination which must be the
 |           [sign](#abey_sign)                |
 |     [sendTransaction](#abey_sendTransaction)      
 |    [sendRawTransaction](#abey_sendRawTransaction)   |
-| [sendTrueRawTransaction](#abey_sendTrueRawTransaction)   | -|
+| [sendAbeyRawTransaction](#abey_sendAbeyRawTransaction)   | -|
 |           [call](#abey_call)          |
 |       [estimateGas](#abey_estimateGas)             |
 | [getBlockByHash](#abey_getblockbyhash)         | 
@@ -409,6 +427,8 @@ The examples also do not include the URL/IP & port combination which must be the
 |       [getCommittee](#abey_getCommittee)       |
 |  [getFruitByNumber](#abey_getFruitByNumber)         |
 |  [getFruitByHash](#abey_getFruitByHash)         |
+|  [abey_getBlockFruitCountByNumber](#abey_getBlockFruitCountByNumber)         |
+|  [abey_getBlockFruitCountByHash](#abey_getBlockFruitCountByHash)         |
 |      [getRewardBlock](#abey_getRewardBlock)      |
 |         [getSnailBlockByNumber](#abey_getSnailBlockByNumber)    | 
 |         [getSnailBlockByHash](#abey_getSnailBlockByHash)    | 
@@ -841,6 +861,80 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"abey_getBalance","params":["0xc9
 
 ***
 
+#### abey_getLockBalance
+
+Returns the lock balance of the account of given address.
+
+##### Parameters
+
+1. `DATA`, 20 Bytes - address to check for balance.
+2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`, see the [default block parameter](#the-default-block-parameter)
+
+##### Example Parameters
+```js
+params: [
+   '0xc94770007dda54cF92009BFF0dE90c06F603a09f',
+   'latest'
+]
+```
+
+##### Returns
+
+`QUANTITY` - integer of the current balance in wei.
+
+
+##### Example
+```js
+// Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"abey_getLockBalance","params":["0xc94770007dda54cF92009BFF0dE90c06F603a09f", "latest"],"id":1}'
+
+// Result
+{
+  "id":1,
+  "jsonrpc": "2.0",
+  "result": "0x0234c8a3397aab58" // 158972490234375000
+}
+```
+
+***
+
+#### abey_getTotalBalance
+
+Returns the total balance of the account of given address.
+
+##### Parameters
+
+1. `DATA`, 20 Bytes - address to check for balance.
+2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`, see the [default block parameter](#the-default-block-parameter)
+
+##### Example Parameters
+```js
+params: [
+   '0xc94770007dda54cF92009BFF0dE90c06F603a09f',
+   'latest'
+]
+```
+
+##### Returns
+
+`QUANTITY` - integer of the current balance in wei.
+
+
+##### Example
+```js
+// Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"abey_getTotalBalance","params":["0xc94770007dda54cF92009BFF0dE90c06F603a09f", "latest"],"id":1}'
+
+// Result
+{
+  "id":1,
+  "jsonrpc": "2.0",
+  "result": "0x0234c8a3397aab58" // 158972490234375000
+}
+```
+
+***
+
 #### abey_getStorageAt
 
 Returns the value from a storage position at a given address. 
@@ -1169,7 +1263,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"abey_sendRawTransaction","params
 
 ***
 
-#### abey_sendTrueRawTransaction
+#### abey_sendAbeyRawTransaction
 
 When transaction contain payer or fee,Creates new message call transaction or a contract creation for signed transactions.
 
@@ -1191,7 +1285,7 @@ Use [abey_getTransactionReceipt](#abey_gettransactionreceipt) to get the contrac
 ##### Example
 ```js
 // Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"abey_sendTrueRawTransaction","params":[{see above}],"id":1}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"abey_sendAbeyRawTransaction","params":[{see above}],"id":1}'
 
 // Result
 {
@@ -2357,6 +2451,78 @@ curl -X POST --data '{"jsonrpc":"2.0", "method":"abey_getFruitByHash", "params":
 
 ***
 
+
+#### abey_getBlockFruitCountByNumber
+> > 
+Returns the number of fruits in a block matching the given block number.
+
+
+##### Parameters
+
+1. `QUANTITY|TAG` - integer of a block number, or the string `"earliest"`, `"latest"` or `"pending"`, as in the [default block parameter](#the-default-block-parameter).
+
+##### Example Parameters
+```js
+params: [
+   '0xe8', // 232
+]
+```
+
+##### Returns
+
+`QUANTITY` - integer of the number of transactions in this block.
+
+##### Example
+```js
+// Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"abey_getBlockFruitCountByNumber","params":["0xe8"],"id":1}'
+
+// Result
+{
+  "id":1,
+  "jsonrpc": "2.0",
+  "result": "0xa" // 10
+}
+```
+
+***
+
+#### abey_getBlockFruitCountByHash
+
+Returns the number of fruits in a block from a block matching the given block hash.
+
+
+##### Parameters
+
+1. `DATA`, 32 Bytes - hash of a block.
+
+##### Example Parameters
+```js
+params: [
+   '0xb903239f8543d04b5dc1ba6579132b143087c68db1b2168786408fcbce568238'
+]
+```
+
+##### Returns
+
+`QUANTITY` - integer of the number of transactions in this block.
+
+
+##### Example
+```js
+// Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"abey_getBlockFruitCountByHash","params":["0xb903239f8543d04b5dc1ba6579132b143087c68db1b2168786408fcbce568238"],"id":1}'
+
+// Result
+{
+  "id":1,
+  "jsonrpc": "2.0",
+  "result": "0xc" // 11
+}
+```
+
+***
+
 #### abey_getRewardBlock
 
 return the fast block position where the given snail block is rewarded
@@ -2771,72 +2937,6 @@ curl -X POST --data '{"jsonrpc":"2.0", "method":"abey_getSnailRewardContent", "p
 
 ***
 
-#### abey_getRecentChainRewardContent
-
-get snailBlock pos reward imfomation, including snailBlock miner,fruit miner and committee reward for each fruit 
-
-##### Parameters
-none
-
-##### Returns
-- `Number`: `QUANTITY`,      -snailblock number 
-- `blockminer`: `QUANTITY`,  -snailblock miner address and  reward 
-- `committeReward`: `Array`,  -committee member address and reward for all fruit 
-    - `Address`:  `DATA`, 20 Bytes - address of the delegate.
-    - `Amount`: `QUANTITY`, - reward amount
-    - `Staking`:`QUANTITY`, - staking amount when cal reward
-- `foundationReward`:  -foundation reward 
-- `fruitminer`:  -fruit miner address and reward for each fruit
-- `time`:  -miner snail block time
-
-##### Example
-```js
-// Request
-curl -X POST --data '{"jsonrpc":"2.0", "method":"abey_getRecentChainRewardContent", "params":[],"id":100}'
-
-// Result
-{
-	"jsonrpc": "2.0",
-	"id": 100,
-	"result": {
-                Number: "0x9b40",
-                blockminer: {
-                  Address: "0x3dd442d92e887700f61b0d29aa73094ecedde7a1",
-                  Amount: 52432209984299000000,
-                  Staking: null
-                },
-                committeReward: [{
-                    Items: [{...}, {...}, {...}]
-                }, {
-              	  Items: [{...}, {...}]
-                }, {
-                    Items: [{...}, {...}]
-                }, {
-                    Items: [{...}]
-                }, {
-                    Items: [{...}]
-                }, {
-                    Items: [{...}]
-                }, {
-                    Items: [{...}]
-                }],
-                foundationReward: {
-                  Address: "0xda79b1c2645750c655d848e04c27e2cd9d263c48",
-                  Amount: 0,
-                  Staking: null
-                },
-                fruitminer: [{
-                    Address: "0x3dd442d92e887700f61b0d29aa73094ecedde7a1",
-                    Amount: 26216104992149000000,
-                    Staking: null
-                }],
-                time: "0x5e6036ac"
-              }
-}
-```
-
-***
-
 #### abey_getChainRewardContent
 
 get snailBlock pos reward imfomation, including snailBlock miner,fruit miner and committee reward for each fruit 
@@ -2933,7 +3033,7 @@ params: [
 ##### Example
 ```js
 // Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"abey_getBalance","params":["ABEYWkjDk3QyxZqshGPk6KtasYDc97N6yZTk2", "latest"],"id":1}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"abey_balance","params":["ABEYWkjDk3QyxZqshGPk6KtasYDc97N6yZTk2", "latest"],"id":1}'
 
 // Result
 {
