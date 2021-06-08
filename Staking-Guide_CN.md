@@ -14,7 +14,7 @@
 或者直接下载[对应平台版本](https://github.com/abeychain/go-abey/releases)
 ## 编译Impawn-CLI
 
-`初链Impawn CLI` 是一个可以调用质押合约参与pos委员会选举的工具，提供了质押，追加，更新fee，赎回，提取和查询方法。 
+`Impawn CLI` 是一个可以调用质押合约参与pos委员会选举的工具，提供了质押，追加，更新fee，赎回，提取和查询方法。 
 [详情](https://github.com/abeychain/go-abey/wiki/Impawn-CLI).
 
 ### 验证节点配置
