@@ -863,7 +863,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"abey_getBalance","params":["0xc9
 
 #### abey_getLockBalance
 
-Returns the lock balance of the account of given address.
+Returns the locked balance of the account of given address.
 
 ##### Parameters
 

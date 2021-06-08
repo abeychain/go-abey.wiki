@@ -55,7 +55,7 @@ Follow the appropriate link below to find installation instructions for your pla
 ./gabey  --rpc --rpcaddr 127.0.01 --rpcport 8545 --rpcapi "abey,net,web3,impawn"  console
 ```
 
-`gabey` will listen all ip address when giving `--rpcaddr 0.0.0.0`, you can give the exact ip address that want to connect, or `--rpcaddr 127.0.01` only allow running on the host to connect `gabey`.
+`gabey` will listen all ip address when giving `--rpcaddr 0.0.0.0`, you can give the exact ip address that want to connect, or `--rpcaddr 127.0.0.1` only allow running on the host to connect `gabey`.
 
 **`gabey` support `BFT`**
 ```

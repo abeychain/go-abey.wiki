@@ -5,8 +5,6 @@
 
 [Developers' Guide](https://github.com/abeychain/go-abey/wiki/Developers-Guide)
 
-[Impawn CLI](https://github.com/abeychain/go-abey/wiki/Impawn-CLI)
-
 ### Interface Documentation
 
 [Command Line Options](https://github.com/abeychain/go-abey/wiki/Command-Line-Options)
@@ -15,6 +13,9 @@
 
 [JSON RPC API](https://github.com/abeychain/go-abey/wiki/RPC-API)
 
+### Usage
+
+[Managing Accounts](https://github.com/abeychain/go-abey/wiki/Managing-your-accounts)
 
 ### Staking
 
@@ -23,6 +24,3 @@
 [Staking ABI](https://github.com/abeychain/go-abey/wiki/Staking-ABI)
 
 [Staking Guide](https://github.com/abeychain/go-abey/wiki/Staking-Guide)
-
-[Staking Guide中文](https://github.com/abeychain/go-abey/wiki/Staking-Guide_CN)
-
